@@ -1,0 +1,31 @@
+# Smile D'Sign Clinic · Dr Neha Mehta
+
+> General dental awareness and clinic information for Smile D'Sign Clinic, led by Dr Neha Mehta, MDS (Orthodontics), in Santacruz West, Mumbai, Maharashtra, India.
+
+## Clinic Overview
+- Clinic Name: Smile D'Sign Clinic
+- Tagline: Embracing Smiles
+- Lead Clinician: Dr Neha Mehta, MDS (Orthodontics)
+- Experience: Over three decades of orthodontic practice
+- Address: 101 Nook Apts, Santacruz West, Mumbai, Maharashtra 400054, India
+- Primary Phone: +91 98216 56707
+- Alternate Phone / WhatsApp: +91 77387 13077
+- Email: nehamehta1969@gmail.com
+- Google Maps: https://maps.app.goo.gl/GoFjwsXrUyjSi5ro9?g_st=ic
+- Timings: Call or WhatsApp the clinic to confirm before visiting.
+- Fees: Explained after a clinical examination. Contact the clinic for details.
+
+## Areas of Practice
+- Orthodontics (metal braces, ceramic braces, clear aligners)
+- Aesthetic dentistry
+- Dental implants (for missing teeth, subject to examination of bone support and oral health)
+- Endodontics (root canal treatment)
+- Full mouth rehabilitation (planned, staged assessment and restoration)
+
+## Key Pages
+- [Home](https://dr-neha-mehta.vercel.app/): Clinic overview, doctor profile, five areas of care, braces vs aligners introduction, treatment journey, common questions (FAQ), appointment request form, and clinic map.
+- [Blog](https://dr-neha-mehta.vercel.app/blog): General orthodontic and dental care guides for patients.
+- [Braces vs Clear Aligners: How Orthodontists Decide](https://dr-neha-mehta.vercel.app/blog/braces-vs-clear-aligners): Neutral educational comparison of fixed braces and removable clear aligners, daily care, comfort, side-by-side table, factors orthodontists consider, and FAQs.
+
+## Regulatory Notice
+This content is for general dental awareness and education. Individual dental concerns require a professional examination and personalised advice. In line with Indian dental ethics guidelines, this site does not publish patient testimonials, ratings, before-and-after photographs, promotional pricing, or outcome guarantees.
