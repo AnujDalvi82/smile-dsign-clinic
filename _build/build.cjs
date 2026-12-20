@@ -116,7 +116,6 @@ const FAQ = `
 <section class="faq" id="faq">
   <div class="wrap">
     <div class="faq-side">
-      <span class="eyebrow rv">Common questions</span>
       <h2 class="rv d1">Questions patients <em>often ask.</em></h2>
       <p class="lead rv d2">Short, general answers about the clinic and orthodontic treatment. For anything specific to you, an examination is always the right first step.</p>
       <div class="faq-tools rv d2">
