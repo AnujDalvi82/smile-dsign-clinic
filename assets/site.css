@@ -811,11 +811,19 @@ footer .socials a:hover{background:var(--gold);color:var(--ink);border-color:var
   .nav ul,.nav .btn{display:none}
   .burger{display:grid}
   .hero{min-height:auto;padding:104px 0 56px}
-  .hero .wrap,.about .wrap,.book .wrap,.visit .wrap,.faq .wrap,.article-wrap,.post-card,.compare-hook .wrap{grid-template-columns:minmax(0,1fr)}
-  .hero-stage{order:-1;position:relative;inset:auto;min-height:0;margin:0 auto 4px;opacity:1;pointer-events:none;z-index:1;width:100%}
-  .hero-copy{position:relative;z-index:1}
-  .hero-smile-art{width:min(300px,80vw);margin-inline:auto}
-  .hero-smile-script{display:block;font-size:30px;margin-top:-4px}
+  .hero .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .about .wrap,.book .wrap,.visit .wrap,.faq .wrap,.article-wrap,.post-card,.compare-hook .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero-copy{display:contents}
+  .hero-copy .eyebrow{order:1;align-self:flex-start}
+  .hero h1{order:2}
+  .hero-stage{order:3;position:relative;inset:auto;min-height:0;margin:6px auto 12px;opacity:1;pointer-events:none;z-index:1;width:100%}
+  .hero-doc{order:4}
+  .hero .lead{order:5}
+  .hero .cta{order:6}
+  .trust-badges{order:7}
+  .hero-copy .socials{order:8}
+  .hero-smile-art{width:min(280px,78vw);margin-inline:auto}
+  .hero-smile-script{display:block;font-size:28px;margin-top:-6px}
   .map{height:340px;min-height:300px}
   .services{grid-template-columns:1fr 1fr}
   .svc,.svc:nth-child(4),.svc:nth-child(5){grid-column:span 1}
@@ -834,13 +842,13 @@ footer .socials a:hover{background:var(--gold);color:var(--ink);border-color:var
   .wrap{width:calc(100% - 32px)}
   .eyebrow{font-size:11px;letter-spacing:.14em;gap:8px}
   .eyebrow::before{width:16px}
-  .hero{padding:92px 0 44px}
-  .hero h1{font-size:clamp(34px,10.2vw,46px);margin:12px 0 12px}
+  .hero{padding:98px 0 44px}
+  .hero h1{font-size:clamp(34px,10.2vw,46px);margin:12px 0 6px}
   .hero .cta{margin:20px 0 18px}
   .hero .cta .btn{flex:1 1 100%}
-  .hero-stage{min-height:0;margin:0 auto 2px}
-  .hero-smile-art{width:min(240px,70vw)}
-  .hero-smile-script{font-size:26px;margin-top:-6px}
+  .hero-stage{min-height:0;margin:4px auto 10px}
+  .hero-smile-art{width:min(230px,68vw)}
+  .hero-smile-script{font-size:25px;margin-top:-6px}
   .brand b{font-size:18.5px}
   .brand small{font-size:11px;letter-spacing:.09em}
   .brand-mark{width:40px;height:40px}
